@@ -1,0 +1,1 @@
+{"symbol":"IN:ITCHOTELS","period":"annual","unit":"백만 INR","source":"야후 파이낸스","periods":[{"key":"2025-03-31","label":"2025.03.31","consensus":false},{"key":"2026-03-31","label":"2026.03.31","consensus":false}],"rows":[{"title":"매출액","values":[35258.6,41091.2]},{"title":"영업이익","values":[8516.3,10624.2]},{"title":"당기순이익","values":[6345.7,8168.9]}]}

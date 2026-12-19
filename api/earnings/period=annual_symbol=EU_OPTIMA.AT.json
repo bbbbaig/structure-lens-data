@@ -1,0 +1,1 @@
+{"symbol":"EU:OPTIMA.AT","period":"annual","unit":"백만 EUR","source":"야후 파이낸스","periods":[{"key":"2021-12-31","label":"2021.12.31","consensus":false},{"key":"2022-12-31","label":"2022.12.31","consensus":false}],"rows":[{"title":"매출액","values":[47.604,96.475]},{"title":"영업이익","values":[null,null]},{"title":"당기순이익","values":[10.049,42.425]}]}
