@@ -1,0 +1,1 @@
+{"symbol":"IN:ENRIN","period":"annual","unit":"백만 INR","source":"야후 파이낸스","periods":[{"key":"2024-09-30","label":"2024.09.30","consensus":false},{"key":"2025-09-30","label":"2025.09.30","consensus":false}],"rows":[{"title":"매출액","values":[47596,77825]},{"title":"영업이익","values":[12438,14229]},{"title":"당기순이익","values":[6000,11001]}]}
