@@ -1,0 +1,1 @@
+{"symbol":"IN:RUBICON","period":"annual","unit":"백만 INR","source":"야후 파이낸스","periods":[{"key":"2025-03-31","label":"2025.03.31","consensus":false},{"key":"2026-03-31","label":"2026.03.31","consensus":false}],"rows":[{"title":"매출액","values":[12671.04,17311.66]},{"title":"영업이익","values":[2197.06,3560.63]},{"title":"당기순이익","values":[null,2467.35]}]}
